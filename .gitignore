@@ -1,0 +1,52 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+
+# Uploads and media (may contain sensitive project data)
+/uploads/
+/backend/uploads/
+/media/
+/recordings/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.webm
+*.mp4
+*.mov
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+pgdata/
+postgres_data/
+*.dump
+
+# Logs, editors, OS
+*.log
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
